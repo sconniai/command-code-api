@@ -1,0 +1,9 @@
+name = "command-code-api"
+main = "src/index.ts"
+compatibility_date = "2025-05-05"
+
+[vars]
+COMMAND_CODE_API_BASE = "https://api.commandcode.ai"
+# auto: documented Provider API first, CLI route when the plan is refused.
+# provider: Provider API only. generate: CLI route only.
+COMMAND_CODE_ROUTE = "auto"
